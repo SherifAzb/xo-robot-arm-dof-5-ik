@@ -19,6 +19,10 @@
 
 ## Wiring
 
+The full diagram is in [wiring-diagram.png](wiring-diagram.png) and [wiring-diagram.pdf](wiring-diagram.pdf).
+
+[<img src="wiring-diagram.png" width="500" alt="Wiring diagram">](wiring-diagram.pdf)
+
 | From | To |
 |---|---|
 | Arduino A4 (SDA) / A5 (SCL) | PCA9685 SDA / SCL |

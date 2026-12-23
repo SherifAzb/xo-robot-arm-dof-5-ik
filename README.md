@@ -157,16 +157,14 @@ The source files include detailed comments in Egyptian Arabic.
 
 Team project, Faculty of Computers & AI, Benha University.
 
-<img src="docs/team.jpg" alt="The X-O Playing Robotic Arm team" width="700">
-
-- تنسيم جمال عبد العليم، سكشن ١
-- جني رضا محمد عطية، سكشن ١
-- جني هاني عبد اللطيف، سكشن ١
-- روان باسم محمد، سكشن ٢
-- سلمي محمد حمدان، سكشن ٢
-- سيما داود محمد، سكشن ٢
-- شريف ايمن السيد، سكشن ٢
-- طه اشرف طه، سكشن ٢
+- سما داود محمد
+- شريف ايمن السيد
+- طه اشرف طه
+- تنسيم جمال عبد العليم
+- جني رضا محمد عطية
+- جني هاني عبد اللطيف
+- روان باسم محمد
+- سلمي محمد حمدان
 
 ## Contact
 

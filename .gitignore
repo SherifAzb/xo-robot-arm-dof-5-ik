@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Arduino build output
+build/
+*.hex
+*.elf
+*.bin
+*.map
+*.o
+*.d
+*.lst
+*.eep
+*.bak
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
